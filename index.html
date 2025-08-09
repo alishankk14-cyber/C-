@@ -1,0 +1,159 @@
+<!doctype html>
+
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Алишан — портфолио</title>
+  <meta name="description" content="Личное портфолио Алишана — технологии, проекты, навыки и контакты." />
+  <style>
+    :root{
+      --bg:#0b0f14; --card:#0f1720; --accent:#7c5cff; --muted:#94a3b8; --glass: rgba(255,255,255,0.03);
+      --mono: 'Courier New', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+    }
+    /* Page layout */
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, "Helvetica Neue", Arial; background: radial-gradient(1200px 600px at 10% 10%, rgba(124,92,255,0.08), transparent), linear-gradient(180deg,#061017 0%, #071221 50%); color:#e6eef8}
+    .container{max-width:980px;margin:36px auto;padding:28px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#00d4ff);display:grid;place-items:center;font-family:var(--mono);font-weight:700;color:#071221;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    h1{font-size:28px;margin:0}
+    .handle{color:var(--muted);margin-top:6px}/* Cards */
+.grid{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:22px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:14px;padding:18px;box-shadow: 0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+/* About and code style */
+.about p{color:var(--muted);line-height:1.6}
+.code-block{background:linear-gradient(180deg, rgba(0,0,0,0.22), rgba(255,255,255,0.02));padding:14px;border-radius:10px;font-family:var(--mono);font-size:13px;color:#cfe8ff;overflow:auto;border:1px solid rgba(255,255,255,0.03)}
+
+/* Skill chips */
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.chip{padding:8px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-weight:600;font-size:13px;border:1px solid rgba(255,255,255,0.02)}
+
+/* Projects list */
+.project{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.proj-title{display:flex;justify-content:space-between;align-items:center}
+.proj-title b{font-size:14px}
+.muted{color:var(--muted);font-size:13px}
+
+/* Right column */
+.right .card + .card{margin-top:14px}
+.contact a{display:block;color:#d9e7ff;text-decoration:none;margin-bottom:8px}
+
+/* Footer */
+footer{text-align:center;color:var(--muted);margin-top:18px;font-size:13px}
+
+/* Terminal header */
+.term{background:linear-gradient(90deg, rgba(12,17,23,0.6), rgba(7,10,14,0.6));padding:10px;border-radius:10px;font-family:var(--mono);font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.dots{display:flex;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%}
+.red{background:#ff6b6b} .yel{background:#ffb86b} .gre{background:#6bff9e}
+
+/* Responsive */
+@media(max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:86px;height:86px}.right{order:2}}
+
+/* small animation */
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(124,92,255,0.0)}50%{box-shadow:0 0 40px 4px rgba(124,92,255,0.06)}100%{box-shadow:0 0 0 0 rgba(124,92,255,0.0)}}
+.avatar{animation:glow 3.5s infinite}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">AL</div>
+      <div>
+        <h1>Алишан Нуриев</h1>
+        <div class="handle">Разработчик · Технологии · Креатив — Портфолио</div>
+        <div class="muted">Коротко: люблю создавать, программировать и делать ролики про технологии.</div>
+      </div>
+    </header><div class="grid">
+  <main>
+    <section class="card about">
+      <div class="term">
+        <div class="dots"><span class="dot red"></span><span class="dot yel"></span><span class="dot gre"></span></div>
+        <div style="margin-left:8px">~ /home/alishan/profile</div>
+      </div>
+
+      <h2 style="margin-top:12px">Обо мне</h2>
+      <p>Привет! Меня зовут <b>Алишан</b>. Я увлекаюсь технологиями, программированием, созданием контента и играми (особенно Geometry Dash). На этом сайте — мои навыки, проекты и контакты. Здесь всё оформлено в стиле разработчика: терминальные блоки, моноширинный шрифт и минималистичный дизайн, чтобы было удобно копировать код и описания.</p>
+
+      <h3 style="margin-top:12px">Быстрая визитка (копируемый формат)</h3>
+      <pre class="code-block">{
+
+"name": "Alishan Nuriev", "role": "Junior Developer & Creator", "location": "Kazakhstan", "skills": ["HTML", "CSS", "JavaScript (начальный)", "OBS", "Аудио/видео запись"] }</pre>
+
+<h3 style="margin-top:12px">Навыки</h3>
+      <div class="skills">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JS (начальный)</span>
+        <span class="chip">OBS</span>
+        <span class="chip">Аудио запись</span>
+        <span class="chip">Работа с видео</span>
+        <span class="chip">Проектирование уровней GD</span>
+      </div>
+
+      <h3 style="margin-top:14px">Примеры проектов</h3>
+      <div class="project">
+        <div class="proj-title"><b>Трек для уровня Geometry Dash</b><span class="muted">2–3 минуты · музыка для геймплея</span></div>
+        <div class="muted">Короткое описание: подборка мелодий в стиле фонк/retrowave, оптимизированных по длине и динамике под GD.</div>
+      </div>
+
+      <div class="project">
+        <div class="proj-title"><b>Канал про технологии и лайфхаки</b><span class="muted">Трейлер, превью, монтаж</span></div>
+        <div class="muted">Короткое описание: серия роликов по настройке ПК, OBS и созданию роликов с качественным звуком.</div>
+      </div>
+
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h3>Код — пример HTML шаблона</h3>
+      <div class="code-block">&lt;!-- Вставь это в файл index.html --&gt;
+
+<header> <h1>Пример</h1> </header></div>
+
+<h3 style="margin-top:12px">Как можно использовать этот файл</h3>
+      <ul style="color:var(--muted);line-height:1.6">
+        <li>Скопировать весь HTML и загрузить как index.html на хостинг (GitHub Pages, Netlify и т.д.).</li>
+        <li>Редактировать разделы «Обо мне», «Навыки» и «Проекты» под свои реальные данные.</li>
+        <li>Добавить свои ссылки на соцсети или контактный email в правую колонку.</li>
+      </ul>
+    </section>
+  </main>
+
+  <aside class="right">
+    <div class="card contact">
+      <h3>Контакты</h3>
+      <div class="muted">Здесь укажи свои ссылки — например:</div>
+      <a href="#" title="YouTube">YouTube: @AlishanNuriev</a>
+      <a href="#" title="Telegram">Telegram: @Alishan</a>
+      <a href="#" title="E-mail">E-mail: name@example.com</a>
+
+      <h4 style="margin-top:12px">Резюме</h4>
+      <div class="muted">Если нужно — добавь ссылку на PDF или скачиваемый файл.</div>
+    </div>
+
+    <div class="card">
+      <h3>Скрипты и подсказки</h3>
+      <div class="muted">Короткие полезные команды и примеры:</div>
+      <pre class="code-block"># Установка Git
+
+sudo apt install git
+
+Быстрая команда для создания репозитория
+
+git init </pre> </div>
+
+<div class="card" style="margin-top:14px">
+      <h3>Футер / Лицензия</h3>
+      <div class="muted">Этот шаблон — твой. Можешь изменять и публиковать без ограничений.</div>
+    </div>
+  </aside>
+</div>
+
+<footer>© <strong>Алишан Нуриев</strong> — создано в стиле разработчика · Сделай лучше — отредактируй</footer>
+
+  </div>
+</body>
+</html>
